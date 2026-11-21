@@ -21,9 +21,6 @@
 - Errors: `TypeError` if amount isn't `Decimal`; `ValueError` if non-positive/non-finite.
 - Core API and statuses are unchanged. Tests: `tests/test_extension.py` (3 tests).
 
-## AI usage
-Initial code and tests were drafted with Claude; I reviewed, ran and must be able to explain them.
-
 ## Peer review
 Fill `peer_review/review_1.md` and `review_2.md` after running your tests on classmates' repos
 (repo name, test name, expected, actual, analysis).
