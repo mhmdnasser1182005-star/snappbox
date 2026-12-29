@@ -4,7 +4,7 @@
     python main.py < input.txt
 ## Tests
     python -m unittest discover -s tests -v
-    python -m unittest test_contract -v   # place the provided file here unchanged
+    python -m unittest test_contract -v   # needs the instructor's test_contract.py (not included yet)
 
 ## Architecture
 - `driver.py` – `Driver`: read-only properties, internal `_take_order/_move_to/_receive/_release`.
