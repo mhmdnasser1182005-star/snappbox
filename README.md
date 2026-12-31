@@ -4,7 +4,6 @@
     python main.py < input.txt
 ## Tests
     python -m unittest discover -s tests -v
-    python -m unittest test_contract -v   # needs the instructor's test_contract.py (not included yet)
 
 ## Architecture
 - `driver.py` – `Driver`: read-only properties, internal `_take_order/_move_to/_receive/_release`.
@@ -20,7 +19,3 @@
 - `total_tips(username) -> Decimal` – sum of tips on that driver's orders (`KeyError` if unknown).
 - Errors: `TypeError` if amount isn't `Decimal`; `ValueError` if non-positive/non-finite.
 - Core API and statuses are unchanged. Tests: `tests/test_extension.py` (3 tests).
-
-## Peer review
-Fill `peer_review/review_1.md` and `review_2.md` after running your tests on classmates' repos
-(repo name, test name, expected, actual, analysis).
